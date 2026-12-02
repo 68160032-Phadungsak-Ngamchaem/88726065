@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+<body>
+  <h1 style="color: blue;">พอร์ตโฟลิโอของฉัน</h1>
+  <p>ฉันชื่อ นายผดุงศักดิ์ งามแจ่ม กำลังศึกษารายวิชา Front-End Web Development</p>
+
+  <h2>ทักษะที่กำลังศึกษา</h2>
+  <ul>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+  </ul>
+</body>
+<main>
+  <h1>ติดต่อเรา</h1>
+  <form action="#" method="POST">
+    <fieldset>
+      <legend>แบบฟอร์มติดต่อ</legend>
+
+      <label for="name">ชื่อ</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="email">อีเมล</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="topic">หัวข้อ</label>
+      <select id="topic" name="topic">
+        <option value="question">สอบถามทั่วไป</option>
+        <option value="complaint">แจ้งปัญหา</option>
+      </select>
+
+      <label for="message">ข้อความ</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+    </fieldset>
+
+    <button type="submit">ส่งข้อความ</button>
+  </form>
+</main>
+<h1>สวัสดี</h1>
+<button>กดฉัน</button>
+<script>
+  document.querySelector("button").addEventListener("click", () => {
+    document.querySelector("h1").textContent = "คุณกดปุ่มแล้ว";
+  });
+</script>
